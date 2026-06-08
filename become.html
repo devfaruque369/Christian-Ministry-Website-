@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Join the Christ Parables Ministry and become a laborer. Multi-step registration with clear next steps." />
+  <title>Become a Laborer | Christ Parables Ministry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <main class="page-shell page-shell--wide">
+    <section class="hero hero--compact">
+      <p class="eyebrow">Become a Laborer</p>
+      <h1>Join the Ministry in a 40-Day Equipping Journey</h1>
+      <p class="hero-copy">Full access, no credit card required, guided training to serve with clarity and confidence.</p>
+    </section>
+
+    <section class="benefits-grid">
+      <article class="benefit-card">
+        <h2>Full Access</h2>
+        <p>All ministry resources, training content, and support materials included.</p>
+      </article>
+      <article class="benefit-card">
+        <h2>No Credit Card</h2>
+        <p>Register freely with your name and email. The invitation is simply an offering.</p>
+      </article>
+      <article class="benefit-card">
+        <h2>Guided Training</h2>
+        <p>Receive step-by-step guidance through scripture, reflection, and spiritual practice.</p>
+      </article>
+    </section>
+
+    <section class="social-proof">
+      <h2>Trusted by seekers and servants</h2>
+      <div class="testimonial-grid">
+        <blockquote class="testimonial-card">
+          <p>“The ministry helped me connect scripture with daily purpose in a way that felt tender and true.”</p>
+          <cite>— Sarah, volunteer</cite>
+        </blockquote>
+        <blockquote class="testimonial-card">
+          <p>“A calm, focused path into service. The training made me feel prepared, not overwhelmed.”</p>
+          <cite>— Daniel, laborer</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="form-shell" aria-labelledby="signupHeading">
+      <h2 id="signupHeading">Register for the 40-Day Journey</h2>
+      <form id="registrationForm" class="registration-form" novalidate>
+        <div class="form-step form-step--active" data-step="1">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required placeholder="Your full name" />
+          <button type="button" class="button button--primary" id="nextStep">Next</button>
+        </div>
+        <div class="form-step" data-step="2">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required placeholder="name@example.com" />
+          <div class="form-actions">
+            <button type="button" class="button button--secondary" id="prevStep">Back</button>
+            <button type="submit" class="button button--primary">Submit</button>
+          </div>
+        </div>
+      </form>
+
+      <section class="confirmation-panel hidden" id="confirmationPanel" aria-live="polite">
+        <h3>Welcome to the Ministry</h3>
+        <p>Thank you for registering. You are now invited to begin the 40-day equipping journey with guided next steps delivered by email.</p>
+        <a class="button button--secondary" href="read.html">Return to Scripture</a>
+      </section>
+    </section>
+  </main>
+  <footer class="footer">
+    <p>Christ Parables Ministry • A high-converting, mobile-optimized path for ministry registration.</p>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
